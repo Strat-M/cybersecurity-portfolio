@@ -1,16 +1,23 @@
-# cybersecurity-portfolio
+# Cybersecurity Portfolio
 
-I became interested in cybersecurity as part of an early childhood habit of taking things apart trying to figure how they worked, that's the easy base of it. That just flourished when I got my first computer and started building them from there, getting Doom to run on strange hardware in school. That lead to going to school for IT, and then joining the Navy as an IT. So that just locked in a track of working a security track with some fun games along the way. 
+I got into cybersecurity the way a lot of people do: taking things apart to see how they
+worked. That habit took off once I had my own computer. I started building them, and in
+school I got Doom running on hardware it was never meant for. That led me to study IT and
+then join the U.S. Navy as an Information Systems Technician, which put me on a security
+track, with some fun competitions along the way.
 
-Network packet tracer CTFs in Navy A school.
-2017 Hack the Machine participation. This one was a bit of a challenge, You were trying hack a simplified boat.
+## Competitions
 
-I loved doing the OSINT taskings from NCL, those were some of the most fun for me to do. While the other tasks aligned with my job.
+- **National Cyber League, Fall 2025:** Platinum individual (169 of 620) and Gold team
+  (149 of 454). The OSINT challenges were my favorite; the other categories lined up with
+  my day job.
+- **Hack the Machine, 2017:** a challenge built around breaking into a simplified boat.
+- **Navy "A" School:** network Packet Tracer CTFs.
 
-# NCL Fall 2025 Participation
-![Badge](https://cdn.cyberskyline.com/public/img/medals/platinum.svg)
-[Individual Report](https://cyberskyline.com/world/684c235bdbe1ed8e2a7f7e6f/report/5ab5587b7661202e2e904800)
+## NCL Fall 2025 reports
 
-![Badge](https://cdn.cyberskyline.com/public/img/medals/gold.svg)
-[Team Report](https://cyberskyline.com/world/684c235bdbe1ed8e2a7f7e72/report/684c235bdbe1ed8e2a7f7e96)
+![Platinum](https://cdn.cyberskyline.com/public/img/medals/platinum.svg)
+[Individual report](https://cyberskyline.com/world/684c235bdbe1ed8e2a7f7e6f/report/5ab5587b7661202e2e904800)
 
+![Gold](https://cdn.cyberskyline.com/public/img/medals/gold.svg)
+[Team report](https://cyberskyline.com/world/684c235bdbe1ed8e2a7f7e72/report/684c235bdbe1ed8e2a7f7e96)
